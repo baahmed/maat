@@ -1,0 +1,51 @@
+Maat: An Agentic Legal Research Assistant for Competition Law
+Copyright (c) 2026 Basant Mounir, Farida Madkour, Amira Abdelaziz and Asmaa Sami
+
+1. Materials created by the authors
+
+Unless stated otherwise below, the materials in this repository that were
+created by the authors are licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0). These include the case metadata in
+competition_decisions.csv (titles, sectors, legal bases, company lists and
+other extracted fields), the sector mapping, the prompts, the evaluation rubric,
+the anonymized expert scores, the experimental results and the documentation.
+
+You may share and adapt these materials for any purpose, provided you give
+appropriate credit, provide a link to the license and indicate if changes were
+made. Please cite the accompanying paper (see the citation in README.md).
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The source code of Maat is not part of this repository and is not licensed
+here.
+
+2. Third-party materials
+
+The competition decisions, the English translations of those decisions, and the
+documents in "Theoretical Guidelines/" are not the authors' work. They remain
+subject to the terms of their sources, which are not changed by this license:
+
+- European Commission: decisions and other Commission documents may be reused
+  under Commission Decision 2011/833/EU on the reuse of Commission documents.
+- Autorité de la concurrence (France): decisions are published on data.gouv.fr
+  under the Licence Ouverte 2.0. Each decision must be identified as a
+  "décision de l'Autorité de la concurrence", and only the French text is
+  authentic.
+- Autorità Garante della Concorrenza e del Mercato (Italy): documents published
+  on agcm.it may be reused under CC BY 4.0, subject to copyright where
+  applicable, data protection and the site's terms of use.
+- Bundeskartellamt (Germany): decisions are public information published on
+  bundeskartellamt.de, used with the authority's confirmation.
+- Comisión Nacional de los Mercados y la Competencia (Spain): decisions are
+  public information published on cnmc.es.
+
+The English translations are unofficial machine translations. Only the
+original-language text of each decision is authentic, and the translations must
+not be presented as official versions.
+
+3. No warranty
+
+The materials are provided "as is", without warranty of any kind. They are not
+legal advice, and the authors accept no liability for their use. The materials
+do not represent the views of any competition authority or of any institution
+with which the authors are or were affiliated.
